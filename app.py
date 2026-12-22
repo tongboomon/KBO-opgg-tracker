@@ -10,7 +10,7 @@ st.caption("KBO 공식 홈페이지 데이터를 기반으로 한 OP.GG 스타�
 # CSV 데이터 불러오기
 @st.cache_data
 def load_data():
-    return pd.read_csv("kbo_team_rank.csv")
+    return pd.read_csv("data/kbo_team_rank.csv")
 
 try:
     df = load_data()

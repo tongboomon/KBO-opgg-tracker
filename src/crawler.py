@@ -28,5 +28,5 @@ if __name__ == "__main__":
     print(df.to_string(index=False))
     
     # 나중에 분석하거나 웹에 띄우기 편하게 CSV 파일로 저장
-    df.to_csv("kbo_team_rank.csv", index=False, encoding="utf-8-sig")
+    df.to_csv("data/kbo_team_rank.csv", index=False, encoding="utf-8-sig")
     print("\n완료! 'kbo_team_rank.csv' 파일로 저장되었습니다.")
